@@ -31,5 +31,5 @@ Project Reports
 ======
 *: corresponding author
 
-* **Sa, H.**, Shen, Q.*, Treece, B., Ashour, L., Winner, K. and Peters, T. (2025). *Seattle 2024 Commute Survey*. Seattle, WA: Mobility Innovation Center, University of Washington. [Download](https://www.commuteseattle.com/wp-content/uploads/2025/04/Commute-Seattle_Seattle-Commute-Survey-24_FIN.pdf)
+* **Sa, H.**, Shen, Q.\*, Treece, B., Ashour, L., Winner, K. and Peters, T. (2025). *Seattle 2024 Commute Survey*. Seattle, WA: Mobility Innovation Center, University of Washington. [Download](https://www.commuteseattle.com/wp-content/uploads/2025/04/Commute-Seattle_Seattle-Commute-Survey-24_FIN.pdf)
 
